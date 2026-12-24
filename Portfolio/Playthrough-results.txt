@@ -1,0 +1,31 @@
+Last Stand playthrough check
+PASS: Title loads from Warehouse
+PASS: QA-01 Warehouse spawn and health
+PASS: QA-02 forward motion
+PASS: QA-02 strafe
+PASS: QA-02 floor and wall collision
+PASS: QA-03 shoulder camera mouse rotation
+PASS: QA-07 shot interval rejects a second shot in the same frame
+PASS: QA-06 empty magazine blocks shots
+PASS: QA-07 reload blocks shots and duplicate reload
+PASS: QA-07 reload transfers correct reserve rounds
+PASS: QA-08 wave spawns active infected
+PASS: QA-08 infected navigates toward player
+PASS: QA-09 infected cannot hit outside melee range
+PASS: QA-08 baked path routes around Warehouse freight
+PASS: QA-09/QA-10 attacks lead to game over
+PASS: QA-10 health stays at zero after death
+PASS: QA-14 restart resets health, ammo, position and waves
+PASS: QA-04 a valid raycast reduces health and raises hit feedback
+PASS: QA-11 Abandoned Warehouse clears all 5 enemies in 2 waves
+PASS: Extraction reachable on the baked navigation surface
+PASS: QA-12 Warehouse extraction opens transition screen
+PASS: QA-13 correct Outpost scene, fresh spawn and higher enemy count
+PASS: QA-05 a shot cannot damage a target beyond rifle range
+PASS: QA-04 a valid raycast reduces health and raises hit feedback
+PASS: QA-11 Military Outpost clears all 10 enemies in 3 waves
+PASS: Extraction reachable on the baked navigation surface
+PASS: QA-12 Outpost extraction completes the campaign
+PASS: Unity Play Mode logged zero errors or exceptions
+PASS: Gameplay recording captured 3044 frames
+COMPLETE: full two-level playthrough, restart and capture.

@@ -1,0 +1,15 @@
+Last Stand Input System verification
+PASS: Enter starts the Warehouse
+PASS: W moves forward
+PASS: S moves backward
+PASS: D moves right
+PASS: A moves left
+PASS: Mouse delta turns the view
+PASS: Escape pauses
+PASS: Escape resumes
+PASS: Left mouse button fires
+PASS: R starts reloading
+PASS: Reload restores the magazine from reserve
+PASS: Survivor reaches the ammunition cache
+PASS: E at the cache replenishes the reserve
+COMPLETE
